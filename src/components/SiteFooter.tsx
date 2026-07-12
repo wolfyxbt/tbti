@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { DISCLAIMER_SHORT } from '../data/copy'
 import XIcon from './XIcon'
+import GitHubIcon from './GitHubIcon'
 
 export default function SiteFooter() {
   return (
@@ -13,15 +14,26 @@ export default function SiteFooter() {
             完整免责声明
           </Link>
         </p>
-        <a
-          href="https://x.com/wolfyxbt"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-3 inline-flex min-h-11 items-center gap-1.5 text-text-faint transition hover:text-text-dim"
-        >
-          <XIcon className="h-3.5 w-3.5" />
-          @wolfyxbt
-        </a>
+        <div className="mt-3 flex items-center justify-center gap-6">
+          <a
+            href="https://x.com/wolfyxbt"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-11 items-center gap-1.5 text-text-faint transition hover:text-text-dim"
+          >
+            <XIcon className="h-3.5 w-3.5" />
+            @wolfyxbt
+          </a>
+          <a
+            href="https://github.com/wolfyxbt/tbti"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-11 items-center gap-1.5 text-text-faint transition hover:text-text-dim"
+          >
+            <GitHubIcon className="h-3.5 w-3.5" />
+            GitHub
+          </a>
+        </div>
       </div>
     </footer>
   )

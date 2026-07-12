@@ -8,7 +8,9 @@
 
 你是钻石手还是纸手？聪明钱还是接盘侠？
 
-[创作者 @wolfyxbt](https://x.com/wolfyxbt)
+**[在线体验 → wolfyxbt.github.io/tbti](https://wolfyxbt.github.io/tbti/)**
+
+[创作者 @wolfyxbt](https://x.com/wolfyxbt) · [GitHub 仓库](https://github.com/wolfyxbt/tbti)
 
 </div>
 
@@ -72,8 +74,8 @@ TBTI 是一个面向币圈和交易爱好者的趣味人格测试。它把交易
 ## 本地运行
 
 ```bash
-git clone <本仓库地址>
-cd tbti-fable5
+git clone https://github.com/wolfyxbt/tbti.git
+cd tbti
 npm install
 npm run dev        # 本地开发，默认 http://localhost:5173
 ```

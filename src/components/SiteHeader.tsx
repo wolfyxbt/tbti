@@ -1,6 +1,7 @@
 import { Link, NavLink } from 'react-router-dom'
 import Wordmark from './Wordmark'
 import XIcon from './XIcon'
+import GitHubIcon from './GitHubIcon'
 
 const navClass = ({ isActive }: { isActive: boolean }) =>
   `flex min-h-11 items-center rounded-full px-3 py-1.5 text-sm transition-colors ${
@@ -32,6 +33,15 @@ export default function SiteHeader() {
           className="flex h-11 w-11 items-center justify-center rounded-full text-text-dim transition hover:bg-surface-2 hover:text-text"
         >
           <XIcon />
+        </a>
+        <a
+          href="https://github.com/wolfyxbt/tbti"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="TBTI 的 GitHub 仓库"
+          className="flex h-11 w-11 items-center justify-center rounded-full text-text-dim transition hover:bg-surface-2 hover:text-text"
+        >
+          <GitHubIcon />
         </a>
         <Link
           to="/quiz"
