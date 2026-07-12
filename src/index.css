@@ -1,0 +1,182 @@
+@import 'tailwindcss';
+
+/* ============================================================
+   TBTI 设计系统 token(§7.0)— Light 主题
+   气质：清爽纸感 × 拟人 IP;浅冷灰底、四色组、几何块面
+   所有文本色已按 WCAG AA（≥4.5:1）校验
+   ============================================================ */
+
+@theme {
+  /* 背景与表面 */
+  --color-ink: #f6f7fb; /* 全站背景：浅冷灰 */
+  --color-ink-deep: #eceff7; /* 更深一层（对比区） */
+  --color-surface: #ffffff; /* 卡片表面 */
+  --color-surface-2: #e8ebf5; /* 浮起表面 / hover / 轨道 */
+  --color-line: #d4daea; /* 描边 */
+  --color-line-soft: #e4e8f3; /* 弱描边 */
+
+  /* 文字 */
+  --color-text: #182035;
+  --color-text-dim: #4c5670;
+  --color-text-faint: #5f6a87;
+
+  /* 四色组（§7.1.2:R×D 四象限，与形象色组同源，取深档保证文本对比度） */
+  --color-grape: #6d4de0; /* 进攻·理性 紫 */
+  --color-grape-deep: #5b3fd1;
+  --color-leek: #15803d; /* 进攻·情绪 绿 */
+  --color-leek-deep: #116b33;
+  --color-tide: #0369a1; /* 防守·理性 蓝青 */
+  --color-tide-deep: #075985;
+  --color-tide-ink: #054e73; /* CTA 渐变深端 */
+  --color-gold: #b45309; /* 防守·情绪 金 */
+  --color-gold-deep: #92400e;
+
+  /* 字体 */
+  --font-display: 'Unbounded', 'ZCOOL QingKe HuangYou', 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', sans-serif;
+  --font-zh: 'ZCOOL QingKe HuangYou', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei',
+    sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', 'Segoe UI', sans-serif;
+
+  /* 圆角与阴影 */
+  --radius-card: 1.25rem;
+  --shadow-pop: 0 12px 32px -12px rgb(24 32 53 / 0.18);
+
+  /* 动效曲线 */
+  --ease-snap: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ---------- 基础 ---------- */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  min-height: 100dvh;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--color-grape) 25%, transparent);
+  color: var(--color-text);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-tide);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ---------- 全站背景氛围：轻渐变 + 几何网格（§7.0） ---------- */
+
+.bg-atmosphere {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(52rem 36rem at 12% -8%, rgb(109 77 224 / 0.09), transparent 62%),
+    radial-gradient(46rem 32rem at 96% 4%, rgb(3 105 161 / 0.08), transparent 60%),
+    radial-gradient(50rem 40rem at 50% 118%, rgb(21 128 61 / 0.07), transparent 58%),
+    var(--color-ink);
+}
+
+.bg-atmosphere::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgb(24 32 53 / 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(24 32 53 / 0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(80rem 60rem at 50% 0%, black 30%, transparent 78%);
+}
+
+/* ---------- 动效（§7.0 至少 2-3 处有意为之） ---------- */
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.86);
+  }
+  70% {
+    transform: scale(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes bar-fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.anim-rise {
+  animation: rise-in 0.55s var(--ease-snap) both;
+}
+.anim-pop {
+  animation: pop-in 0.5s var(--ease-snap) both;
+}
+.anim-float {
+  animation: float-slow 5s ease-in-out infinite;
+}
+.anim-bar {
+  animation: bar-fill 0.9s var(--ease-snap) both;
+  animation-delay: 0.15s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-rise,
+  .anim-pop,
+  .anim-float,
+  .anim-bar {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* 答题选项按下反馈 */
+.option-btn {
+  transition:
+    transform 0.15s var(--ease-snap),
+    border-color 0.15s ease,
+    background-color 0.15s ease;
+}
+.option-btn:active {
+  transform: scale(0.97);
+}

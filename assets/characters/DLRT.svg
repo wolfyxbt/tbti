@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <!-- DLRT 钻石手 · 蓝青组(防守·理性)· 标志物:双手为蓝白棱面钻石,右拳举起 -->
+  <rect width="1000" height="1000" fill="#ffffff"/>
+  <!-- 地面阴影 -->
+  <polygon points="320,872 500,845 680,872 500,896" fill="#e9edf3"/>
+
+  <!-- 躯干(蓝青紧身衣,站桩式稳立) -->
+  <polygon points="382,460 618,460 604,700 396,700" fill="#0ea5e9"/>
+  <polygon points="500,460 618,460 604,700 500,700" fill="#0369a1"/>
+  <polygon points="382,460 432,460 420,700 396,700" fill="#38bdf8"/>
+  <!-- 胸口小钻石纹 -->
+  <polygon points="478,548 522,548 534,566 466,566" fill="#bae6fd"/>
+  <polygon points="466,566 534,566 500,610" fill="#f1f3f7"/>
+
+  <!-- 髋部 -->
+  <polygon points="396,690 604,690 596,750 404,750" fill="#0369a1"/>
+  <polygon points="500,690 604,690 596,750 500,750" fill="#075985"/>
+  <!-- 腿(双腿对称,重心极稳) -->
+  <polygon points="426,750 482,750 474,852 434,852" fill="#0369a1"/>
+  <polygon points="462,750 482,750 474,852 458,852" fill="#075985"/>
+  <polygon points="518,750 574,750 566,852 526,852" fill="#0369a1"/>
+  <polygon points="554,750 574,750 566,852 550,852" fill="#075985"/>
+  <!-- 鞋 -->
+  <polygon points="416,834 484,834 496,864 410,864" fill="#1f2430"/>
+  <polygon points="516,834 584,834 590,864 504,864" fill="#1f2430"/>
+
+  <!-- 左臂(垂于体侧) -->
+  <polygon points="394,494 350,508 334,600 378,604" fill="#0ea5e9"/>
+  <polygon points="334,600 378,604 372,646 328,640" fill="#0369a1"/>
+  <polygon points="324,634 376,634 376,672 324,672" fill="#075985"/>
+
+  <!-- 头(大块头) -->
+  <polygon points="390,170 610,170 665,225 665,420 610,472 390,472 335,420 335,225" fill="#f6c9a0"/>
+  <polygon points="500,170 610,170 665,225 665,420 610,472 500,472" fill="#e7b58b"/>
+  <!-- 短发(深蓝,利落沉稳) -->
+  <polygon points="390,170 610,170 665,225 665,260 335,260 335,225" fill="#0369a1"/>
+  <polygon points="500,170 610,170 665,225 665,260 500,260" fill="#075985"/>
+  <polygon points="398,260 446,260 422,290" fill="#0369a1"/>
+  <polygon points="476,260 524,260 500,294" fill="#0369a1"/>
+  <polygon points="554,260 602,260 578,290" fill="#075985"/>
+  <!-- 坚定平和的双眼 -->
+  <rect x="426" y="316" width="38" height="34" rx="8" fill="#1f2430"/>
+  <rect x="536" y="316" width="38" height="34" rx="8" fill="#1f2430"/>
+  <rect x="432" y="322" width="11" height="11" rx="3" fill="#ffffff"/>
+  <rect x="542" y="322" width="11" height="11" rx="3" fill="#ffffff"/>
+  <!-- 沉稳浅笑 -->
+  <polygon points="470,410 530,410 518,428 482,428" fill="#1f2430"/>
+
+  <!-- 右臂(屈肘举拳) -->
+  <polygon points="608,496 652,510 700,446 662,428" fill="#0ea5e9"/>
+  <polygon points="700,446 662,428 690,362 728,376" fill="#0369a1"/>
+  <polygon points="680,358 744,358 744,408 680,408" fill="#075985"/>
+
+  <!-- 右手:举起的棱面钻石拳 -->
+  <polygon points="696,268 776,268 812,312 660,312" fill="#bae6fd"/>
+  <polygon points="696,268 736,268 704,312 660,312" fill="#f1f3f7"/>
+  <polygon points="660,312 712,312 736,404" fill="#38bdf8"/>
+  <polygon points="712,312 762,312 736,404" fill="#bae6fd"/>
+  <polygon points="762,312 812,312 736,404" fill="#0ea5e9"/>
+  <polygon points="716,330 732,326 728,346 712,350" fill="#ffffff"/>
+
+  <!-- 左手:垂放的棱面钻石拳 -->
+  <polygon points="314,664 386,664 414,702 286,702" fill="#bae6fd"/>
+  <polygon points="314,664 350,664 318,702 286,702" fill="#f1f3f7"/>
+  <polygon points="286,702 334,702 350,788" fill="#38bdf8"/>
+  <polygon points="334,702 382,702 350,788" fill="#bae6fd"/>
+  <polygon points="382,702 414,702 350,788" fill="#0ea5e9"/>
+  <polygon points="332,716 346,712 342,730 328,734" fill="#ffffff"/>
+</svg>
