@@ -224,6 +224,14 @@ export async function renderShareImage(type: TbtiType, scores?: DimScore[]): Pro
     ctx.textBaseline = 'alphabetic'
   })
 
+  /* ---------- 站点地址（右下角） ---------- */
+  ctx.textAlign = 'right'
+  ctx.textBaseline = 'alphabetic'
+  ctx.fillStyle = '#8b94b0'
+  ctx.font = '600 38px Unbounded, sans-serif'
+  ctx.fillText('wolfyxbt.github.io/tbti', pctX, 1556)
+  ctx.textAlign = 'left'
+
   /* ---------- 导出 ---------- */
   return new Promise((resolve, reject) => {
     canvas.toBlob((blob) => (blob ? resolve(blob) : reject(new Error('toBlob failed'))), 'image/png')
